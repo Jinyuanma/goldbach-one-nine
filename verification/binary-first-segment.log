@@ -1,0 +1,4 @@
+Base sieve through 2000000004
+Base primes: 98222287. Sieved odd interval [3999999999999934467, 4000000017179869181].
+Verified 8589934592 consecutive even integers in (4000000000000000000, 4000000017179869184].
+Largest least odd-prime witness: 4801

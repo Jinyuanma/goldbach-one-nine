@@ -1,0 +1,90 @@
+Finite interval [9,900, 9,970]
+Finite Rosser label bins checked: 131,887
+Exact factor patterns checked: 112,488
+Average ordinary modulus mass: 0.03331429
+Parity-split folded modulus mass: 0.001061610 (negative-coefficient charge 0.000011222)
+Folded switched modulus mass: 0.0837209290, leading coefficient: 0.1115516035, auxiliary charge: 7.9e-05
+Short-column leading coefficient: 0.010884292
+Short-column leading coefficient: 0.011297429
+Short-column leading coefficient: 0.010884292
+Ordinary coefficients (unmarked, marked): 0.00101785, 0.00099397
+Switched coefficients (triple, quartet, bad pair): 0.062226 0.065862 0.052436
+Finite-interval switched principal terms: 3.031760105 0.117986738 0.847024277
+Lower main term margin: 0.0026297768
+Upper total error: 0.0024456783
+Residual margin at log N = 9,900: 0.0001840985
+Finite interval [9,970, 10,370]
+Finite Rosser label bins checked: 131,887
+Exact factor patterns checked: 112,488
+Average ordinary modulus mass: 0.03331429
+Parity-split folded modulus mass: 0.001061610 (negative-coefficient charge 0.000011222)
+Folded switched modulus mass: 0.0837209290, leading coefficient: 0.1115516035, auxiliary charge: 1.48e-06
+Short-column leading coefficient: 0.010884292
+Short-column leading coefficient: 0.011223911
+Short-column leading coefficient: 0.010884292
+Ordinary coefficients (unmarked, marked): 0.00101778, 0.00099391
+Switched coefficients (triple, quartet, bad pair): 0.069575 0.076215 0.056363
+Finite-interval switched principal terms: 3.031772539 0.117986495 0.847030169
+Lower main term margin: 0.0026116932
+Upper total error: 0.0022277328
+Residual margin at log N = 9,970: 0.0003839604
+Finite interval [10,370, 11,460]
+Finite Rosser label bins checked: 131,887
+Exact factor patterns checked: 112,488
+Average ordinary modulus mass: 0.03331429
+Parity-split folded modulus mass: 0.001061610 (negative-coefficient charge 0.000011222)
+Folded switched modulus mass: 0.0837209290, leading coefficient: 0.1115516035, auxiliary charge: 3.8e-07
+Short-column leading coefficient: 0.010884292
+Short-column leading coefficient: 0.010995029
+Short-column leading coefficient: 0.010884292
+Ordinary coefficients (unmarked, marked): 0.00101745, 0.00099358
+Switched coefficients (triple, quartet, bad pair): 0.069282 0.075738 0.055382
+Finite-interval switched principal terms: 3.032904590 0.118023944 0.847085754
+Lower main term margin: 0.0026778343
+Upper total error: 0.0017543139
+Residual margin at log N = 10,370: 0.0009235204
+Finite interval [11,460, 12,100]
+Finite Rosser label bins checked: 131,887
+Exact factor patterns checked: 112,488
+Average ordinary modulus mass: 0.03331429
+Parity-split folded modulus mass: 0.001061610 (negative-coefficient charge 0.000011222)
+Folded switched modulus mass: 0.0837209290, leading coefficient: 0.1115532098, auxiliary charge: 2.18e-12
+Short-column leading coefficient: 0.010884370
+Short-column leading coefficient: 0.010889557
+Short-column leading coefficient: 0.010884370
+Ordinary coefficients (unmarked, marked): 0.00101664, 0.00099279
+Switched coefficients (triple, quartet, bad pair): 0.068583 0.074595 0.043734
+Finite-interval switched principal terms: 3.032585218 0.117936935 0.847116942
+Lower main term margin: 0.0030285102
+Upper total error: 0.0008084236
+Residual margin at log N = 11,460: 0.0022200866
+Finite interval [11,520, 13,350]
+Finite Rosser label bins checked: 131,887
+Exact factor patterns checked: 112,488
+Average ordinary modulus mass: 0.03331429
+Parity-split folded modulus mass: 0.001061610 (negative-coefficient charge 0.000011222)
+Folded switched modulus mass: 0.0837209290, leading coefficient: 0.1115532210, auxiliary charge: 1.21e-12
+Short-column leading coefficient: 0.010884370
+Short-column leading coefficient: 0.010884370
+Short-column leading coefficient: 0.010888752
+Ordinary coefficients (unmarked, marked): 0.00101660, 0.00099276
+Switched coefficients (triple, quartet, bad pair): 0.068548 0.074538 0.043621
+Finite-interval switched principal terms: 3.032580954 0.117935768 0.847109166
+Lower main term margin: 0.0031923314
+Upper total error: 0.0008036535
+Residual margin at log N = 11,520: 0.0023886778
+Upper ray
+Finite Rosser label bins checked: 131,887
+Exact factor patterns checked: 48,473
+Average ordinary modulus mass: 0.03331429
+Parity-split folded modulus mass: 0.001061610 (negative-coefficient charge 0.000011222)
+Folded switched modulus mass: 0.0837209290, leading coefficient: 0.1115533604, auxiliary charge: 9.52e-20
+Short-column leading coefficient: 0.010884377
+Short-column leading coefficient: 0.010884402
+Short-column leading coefficient: 0.010884377
+Ordinary coefficients (unmarked, marked): 0.00101557, 0.00099152
+Switched coefficients (triple, quartet, bad pair): 0.067279 0.060501 0.041455
+Switched principal terms: 3.026887090 0.124440149 0.846923204
+Lower main term margin: 0.0022093309
+Upper total error: 0.0002400744
+Residual margin at log N = 13,350: 0.0019692565

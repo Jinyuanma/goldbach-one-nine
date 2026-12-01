@@ -1,0 +1,435 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Explicit ranges and a finite distribution problem for Goldbach (1+1.9)},pdfauthor={Jinyuanma}}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}[proposition]{Lemma}
+\newcommand{\indic}{\mathbf{1}}
+\newcommand{\B}{4\,000\,000\,034\,359\,738\,368}
+\newcommand{\tailstart}{9\,875}
+\newcommand{\norm}{\mathcal G}
+\newcommand{\repo}{https://github.com/Jinyuanma/goldbach-one-nine}
+
+\title{Explicit ranges and a finite distribution problem\protect\\
+       for Goldbach \texorpdfstring{$(1+1.9)$}{(1+1.9)}}
+\author{Jinyuanma}
+\date{30 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study explicit coverage for representations \(N=p+rq\) with \(p,q\) prime,
+\(r=1\) or prime, and \(r^{10}\le q^9\). An exact segmented sieve extends
+the published binary Goldbach verification from \(4\cdot10^{18}\) to
+\(\B\). Under Dirichlet GRH, the accompanying sieve calculations give a
+large-number range starting at \(\log N=\tailstart\), and cover 31 divisibility
+classes in a short interval near the computational endpoint. We give the range,
+its rational certificates, and a finite one-sided estimate sufficient to
+extend the analytic range down to \(\log N=4600\). The general interval
+following the computational endpoint remains open in this approach.
+\end{abstract}
+
+\section{Statement of the problem}
+
+Write \(L=\log N\) for the natural logarithm of an even integer \(N\), and
+let \(D(N)\) count triples \((p,r,q)\) satisfying
+\begin{equation}\label{eq:target}
+ N=p+rq,\qquad p,q\text{ prime},\qquad r=1\text{ or prime},\qquad r^{10}\le q^9.
+\end{equation}
+For \(r>1\) the inequality forces \(r<q\), so each eligible semiprime
+complement has a unique ordering. The case \(r=1\) is binary Goldbach.
+Li and Liu prove \(D(N)>0.0004 C(N)N/L^2\) for all sufficiently large even
+\(N\) unconditionally, with no numerical cutoff in their theorem
+statement \cite[Theorem~1.1]{liliu}. We use their singular factor
+\[
+ C(N)=\prod_{\ell>2}\left(1-\frac{1}{(\ell-1)^2}\right)
+      \prod_{\substack{\ell>2\\\ell\mid N}}\frac{\ell-1}{\ell-2},
+ \qquad \norm=\frac38 C(N)\frac{N}{L^2},
+\]
+where \(\ell\) runs over primes. The objective here is \(D(N)>0\) for each
+even \(N\ge 10^{18}\) under Dirichlet GRH, which we take to include the
+Riemann hypothesis for \(\zeta(s)\).
+
+The analytic arguments use the explicit linear-sieve inputs of Our Proof
+\cite[Sections~2--4]{ourproof}, explicit prime-counting and Mertens
+estimates \cite{leenosal}, and the large sieve \cite{mv,preissmann}.
+The companion notes contain the detailed inequalities for choosing the
+levels, switching, and bounding remainders. The programs check the finite
+arithmetical implications of those inequalities using rational bounds,
+and use exact integer sieves for finite prime data. The analytic
+inequalities remain subject to independent review.
+
+\section{The verified binary interval}\label{sec:binary}
+
+\begin{proposition}\label{prop:binary}
+Every even integer \(4\le N\le B=\B\) satisfies \eqref{eq:target}
+with \(r=1\).
+\end{proposition}
+
+\begin{proof}
+Oliveira e Silva, Herzog and Pardi cover \(4\le N\le A=4\cdot10^{18}\)
+\cite{oeshp}. For the extension we use two adjacent runs of an
+Eratosthenes sieve. For each even endpoint pair \((a,b]\), let
+\(K=65535\) and sieve the odd integers in \([a+2-K,b-3]\). The base sieve
+uses all primes through \(\lfloor\sqrt{b-3}\rfloor\). For each odd base
+prime \(s\), mark its odd multiples starting at the first one in the
+interval at least \(s^2\). Every composite has a prime divisor at most
+its square root, and this marking preserves every prime.
+
+Let \(c_j\) be the resulting composite bit at \(a+2-K+2j\). The bit
+\(i\) for \(N=a+2+2i\) is initially set. For each odd prime witness
+\(p\le K\) the bit is ANDed with \(c_{i+(K-p)/2}\).
+Clearing every bit proves the claim for the interval. The implementation
+performs these operations in 64-bit words and masks the final partial
+word. Each computation cleared every bit.
+\end{proof}
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Segment & Even integers checked & Inclusive right endpoint\\
+\midrule
+First & \(8\,589\,934\,592\) & \(4\,000\,000\,017\,179\,869\,184\)\\
+Second & \(8\,589\,934\,592\) & \(\B\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{The short range above the binary endpoint}
+
+The explicit low-range argument in the companion notes applies under
+Dirichlet GRH to \(42.83\le L\le43\) if \(N\) is a multiple of an
+integer in the following list. Here \(u,v\) denote primes.
+\begin{center}
+\small
+\begin{tabular}{@{}lp{0.63\linewidth}r@{}}
+\toprule
+Divisors & Parameters & Number\\
+\midrule
+Fixed & \(30,42,66,70,78,110,130,154\) & 8\\
+\(6uv\) & \(u\in\{17,19\}\), \(v>u\) in \(\{19,23,29,31,37\}\),
+  or \(u=23\) and \(v\in\{29,31\}\) & 11\\
+\(10uv\) & \(u<v\) both in \(\{17,19,23,29\}\) & 6\\
+\(14uv\) & \(u<v\) both in \(\{13,17,19,23\}\) & 6\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For completeness, the sieve starts with \(\Lambda(n)w(n/N)\) on
+\((n,N)=1\), where \(w(x)=x(1-x)\).
+Let \(z=e^{4.5}\), \(y=e^{15.4375}\), and use the odd primes at most
+89 that are coprime to \(N\). Write \(S_d\) for the surviving weighted
+count with \(d\mid N-n\). The starting signed expression is
+\[
+ S_1-\tfrac12\sum_{z<\ell\le y}(S_\ell+S_{\ell^2})
+             -\sum_{\ell>y} S_{\ell^2}.
+\]
+A survivor with a repeated prime factor has nonpositive coefficient.
+A squarefree survivor with at least four factors has at least two
+at most \(y\), since \(y^3>e^{43}\). Thus the only three-factor survivors
+with positive coefficient have one factor at most \(y\) and two above \(y\).
+Subtract their contribution with weight \(1/2\), the bad semiprimes
+\(r<q\) with \(r^{10}>q^9\), and the cost of the true prime powers and the
+unit complement. The remaining quantity is a lower bound for a
+nonnegative weighted count supported on \eqref{eq:target}.
+
+The divisor restrictions remove specific local factors from the ordinary
+and switched sums. For each divisor, the calculation bounds the
+progression errors over the allowed primes, with further prime divisors
+of \(N\) handled by the deletion comparison in the companion proof.
+With \(X=N/6\) and
+\[
+ V_N=\prod_{\substack{3\le \ell\le89\\\ell\nmid N}}
+       \left(1-\frac{1}{\ell-1}\right),
+\]
+the rational margins in units of \(XV_N\) exceed \(10^{-4}\) for each
+of the 31 conditions. Here the product is over primes. The companion
+section on the low range gives the local character estimates and the
+calculation for each class.
+
+The class union in \((A,e^{43}]\) has \(69\,896\,999\,742\,057\,895\)
+even integers. This count uses
+\(\lfloor e^{43}\rfloor=4\,727\,839\,468\,229\,346\,561\)
+and inclusion--exclusion with intersections indexed by least common
+multiple. Proposition~\ref{prop:binary} also covers the entire prefix
+\((A,B]\), including the integers in that prefix outside the class union.
+After accounting for \(3\,299\,687\,254\) common integers, their union
+covers \(69\,897\,013\,622\,239\,825\) even integers in \((A,e^{43}]\),
+about \(19.20671155\%\) of that interval.
+
+For arbitrary even \(N\) in this short interval, the separate polynomial
+weight \(x\sum_{j=1}^{24}(1-x)^j/j\) gives a numerical lower-sieve bound
+of about \(0.265304\) in its own normalization. The bad-pair charge is
+about \(0.117291\), leaving \(0.148012\) for the three-prime charge.
+The current upper bound for that last charge is about \(0.221823\).
+Removing the progression remainder from that charge still leaves a
+negative margin in this configuration.
+
+\section{The explicit analytic upper range}\label{sec:upper}
+
+The companion analytic construction, under Dirichlet GRH, gives
+\begin{equation}\label{eq:tail}
+ D(N)\ge 10^{-5}\norm = 0.00000375\,C(N)\frac{N}{L^2},
+ \qquad L\ge\tailstart.
+\end{equation}
+We describe the common sieve inequality, the coefficient bounds, and the
+arithmetic checks for this range.
+
+\subsection{Weighted inequality and the ratio cutoff}
+
+Put \(c=3/4\), \(b=1-c\), and use
+\(b_n=(1-n/(cN))\Lambda(n)/L\) for \(n\le cN\), \((n,N)=1\).
+The complements \(m=N-n\) lie in \([bN,N)\). For each sieve cutoff
+\(N^{a_j}\), each order \(j'\le4\) is a sum over subsets of
+\(j'\) distinct prime factors, with rational coefficients depending on
+the bins containing their exponents. The signs for orders
+\(0,1,2,3\) are \(+,-,+,-\). Order \(4\) has both a positive and
+a negative family. Each cutoff contributes only if every prime factor
+of \(m\) is at least \(N^{a_j}\). For a fixed marked product \(Q\), the
+sieve uses the remaining nominal level \(N^t/Q\).
+
+For squarefree \(m\), the coefficient verifier shows that the ordinary
+weight is at most one for one or two factors. For three factors we
+subtract its positive part. For four or more factors, the verifier checks
+that the positive part is covered by the specified four-mark deductions,
+including the constraints on the rough leftover. The enumeration uses
+\(\log(m)/L\in[1-\log(4)/L,1]\) and the grid endpoints.
+Repeated factors and true prime powers are charged separately.
+In particular, square complements are removed.
+
+One unit is additionally subtracted for a bad squarefree semiprime.
+For \(r\le q\) and \(m=rq\), the exact bad region obeys
+\begin{equation}\label{eq:angular}
+ 19(\log q-\log r)<\log m
+ \quad\Longleftrightarrow\quad
+ \frac{9}{19}\log m<\log r\le\frac12\log m.
+\end{equation}
+Indeed \(10\log r>9\log q\) is equivalent to
+\(19\log r>9\log m\). The two equalities corresponding to
+\(r=q\) and \(r^{10}=q^9\) cannot occur for distinct primes.
+The switched radial integration uses the order \(r<q\).
+
+The large range is bounded by four main terms and a remainder,
+\begin{equation}\label{eq:ledger}
+ \frac{D(N)}{\norm}\ \ge\ M_{\mathrm{ord}}
+       -M_3-M_4-M_2-E.
+\end{equation}
+Here the first entry is the net ordinary lower main term,
+\(M_3,M_4,M_2\) are switched upper main terms for the three-prime,
+four-mark, and bad-pair families, and \(E\) bounds remainders and
+deletions. The program uses directed enclosures before evaluating the
+lower bound in \eqref{eq:ledger}.
+
+\subsection{Small-character folding and two different second moments}
+
+After identifying inducing primitive characters, small primes with
+principal components can be combined before taking absolute values.
+For a fixed label choice and fixed larger part, let
+\(\mathcal F\) be the downward-closed family of subsets of the small
+prime set permitted by the Rosser tests. For a fixed set \(T\) of
+nonprincipal positions and \(g_p=1/(p-1)\), the alternating coefficient is
+\[
+ A(T)=\sum_{J\,\cap\,T=\varnothing\, :\, T\cup J\in\mathcal F}
+          (-1)^{|J|}\prod_{p\in J}g_p .
+\]
+When \(\sum g_p\le1\), consecutive elementary sums satisfy
+\((i+1)E_{i+1}\le E_i\sum g_p\), so \(A(T)\ge0\).
+Summing over the nonprincipal components gives a factor
+\(\prod_{p\in I}(1-2g_p)\) for each \(I\in\mathcal F\).
+The ordinary-sieve calculation implements the finer parity split in the
+companion notes. Its normalized folded modulus mass is below \(0.001062\).
+
+In a switched sum, write a modulus as the product of a small-prime
+part, a remaining primitive conductor \(f\), and a cofactor. For a fixed
+cofactor and small-prime twist, the long-column moment can be bounded
+by the weighted large sieve. If all the varying conductors are multiples
+of the same prime \(\ell\) and at most \(D\), the distance modulo one from
+a reduced fraction \(a/f\) to any different fraction in this family is
+at least \(\ell/(fD)\). This follows by taking the nonzero numerator
+difference over the common denominator and using \(\ell\mid f\).
+
+\begin{lemma}\label{lem:sieve}
+Let \(I\) be an integer interval of length \(M\) in integers, and let
+\(A(\chi)=\sum_{n\in I}\alpha_n\chi(n)\).
+For \(D>R\ge1\) and a family of conductors \(R<f\le D\), all
+divisible by \(\ell\), one has
+\[
+ \sum_f\frac{1}{\varphi(f)}\sum_{\chi\bmod f}^{*}|A(\chi)|^2
+ \le\left(\frac{M}{R}+\frac{329}{250}\frac{D}{\ell}\right)
+     \sum_{n\in I}|\alpha_n|^2 .
+\]
+The formula applies with \(\ell=1\) for arbitrary conductors.
+\end{lemma}
+
+\begin{proof}
+By the primitive Gauss sum identity and character orthogonality,
+\(f\sum^*_{\chi}|A(\chi)|^2/\varphi(f)\)
+is bounded by \(\sum_{a\bmod f}^{*}|\sum_n\alpha_n e(an/f)|^2\),
+where \(e(x)=e^{2\pi i x}\). The dual weighted large sieve gives
+weights \((M+\kappa/\delta_{a/f})^{-1}\) on this latter sum,
+where \(\delta_{a/f}\) is the circular nearest-neighbour distance.
+The coefficient \(\kappa=\sqrt{1+(2/3)\sqrt{6/5}}\) from the weighted
+Hilbert inequality is below \(329/250\) \cite{preissmann}. The circular
+version follows by applying the line inequality to alternating integer
+translates and using the partial fraction expansion of the cosecant.
+Writing the Dirichlet kernel as the difference of two modulations of
+that cosecant gives the asserted dual weights. Dividing the weight
+denominator by \(f\) gives a bound of \(M/R+\kappa D/\ell\).
+\end{proof}
+
+With \(f\) above the length scale of the short column, a different
+argument suffices for its second moment. For each restored modulus \(u\)
+with \(u>\max \operatorname{supp}(\alpha)\), character orthogonality gives
+\[
+ \frac{1}{\varphi(u)}\sum_{\chi\bmod u}
+   \left|\sum_v\alpha_v\chi(v)\right|^2
+ = \sum_{(v,u)=1}|\alpha_v|^2 .
+\]
+All off-diagonal congruences are absent because the support lies in
+\([1,u-1]\). Applying Cauchy--Schwarz with the two distinct moment
+bounds yields the improvement for the short first factor, including
+some of the bad-pair range. Terms below the split are treated by the
+bilinear large sieve or the explicit GRH bounds for small conductors.
+
+\subsection{Uniform numerical inequalities}
+
+On finite intervals the product weight can retain
+\[
+ \frac{\log p}{L}\le 1-\frac1{L_+}\sum_{j=1}^{32}\frac{(m/N)^j}{j},
+ \qquad L\le L_+,
+\]
+which follows from \(p=N-m\) and the logarithm series.
+With the triangular weight, the resulting bound is increasing and
+convex in \(\log(m/N)\) before the upper cutoff. For example, writing
+\(x=m/N\) and differentiating twice, positivity follows from
+\(\sum_{j=1}^{32}(j+1)^2 x^j/j<L_+\) on the enlarged domain.
+This permits the requisite product smoothing with an even kernel.
+The radial polynomial integrals are evaluated as rationals.
+A chord bound with a uniform second-derivative bound encloses the sums
+of angular integrals between the radial endpoints.
+
+The progression terms are bounded by sums of
+\(K L^a\exp(-\Delta L)\) with \(\Delta>0\).
+The code checks that the relevant functions decrease above the left
+endpoint. Thus the numerical checks concern a uniform range,
+including all even integers in a finite interval whose endpoints are
+given in \(L\), and the final half-line.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lr@{}}
+\toprule
+Interval for \(L\) & Certified common lower margin in units of \(\norm\)\\
+\midrule
+\([9\,875,9\,900]\)     & \(0.00001\)\\
+\([9\,900,9\,970]\)     & \(0.00001\)\\
+\([9\,970,10\,370]\)    & \(0.00001\)\\
+\([10\,370,11\,460]\)   & \(0.00001\)\\
+\([11\,460,12\,100]\)   & \(0.00001\)\\
+\([11\,520,13\,350]\)   & \(0.00001\)\\
+\([13\,350,\infty)\)    & \(0.00001\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+The table entries give conservative lower margins. The underlying data
+give the levels, rational coefficients, and the enclosures for
+\eqref{eq:ledger}.
+
+\section{The middle range and a sufficient one-sided estimate}
+
+For \(4600\le L\le10785\), the preliminary sieve ledger leaves a
+budget of \(0.7965\norm\) for the entire bad-pair subtraction.
+The corresponding configuration uses ordinary base level \(0.495\),
+marked ordinary level \(0.496606\), and level \(0.49521\) for
+the combined three-prime and four-mark switching.
+
+Here is one precise type of remaining estimate. Let \(W_N(r,q)\) be
+the smooth central weight for \eqref{eq:angular}, with its
+coefficient and cutoffs as in the \(0.538\)-level construction in the
+companion notes. Let \(\rho_N(d)\) be the corresponding averaged
+squarefree sieve coefficient for \((d,N)=1\), and remove the small
+coprimality exceptions before forming the two prime columns. For
+each primitive conductor \(f\) set
+\[
+ A_N(f)=\sum_{\substack{s\le N^{0.538}/f\\(s,fN)=1}}
+                 \frac{\rho_N(fs)}{\varphi(s)}.
+\]
+For unit-supported columns the high-conductor remainder then has the exact
+form
+\begin{equation}\label{eq:high}
+ \mathcal H_N =
+ \sum_{N^{0.49}<f\le N^{0.538}}
+ \frac{A_N(f)}{\varphi(f)}
+ \sum_{\chi\bmod f}^{*}\overline{\chi(N)}
+ \sum_{r,q} W_N(r,q)\chi(rq),
+\end{equation}
+where \((f,N)=1\) throughout. To see the identity, expand the congruence
+indicator by character orthogonality on each original modulus and
+group the nonprincipal characters by conductor. The coprimality
+exception has its own budget in the original sieve.
+
+A sufficient input for the continuation is
+\(\mathcal H_N\le0.0080\norm\), uniformly for each even
+\(N\) in the specified range, with the stated weight and sieve.
+The other summands, including the end windows and low conductors,
+are included in the accompanying numerical ledger for this
+configuration. This input is still open. Related estimates above
+the square-root level, including \cite{polymath} and the weighted
+estimates used by Li and Liu, motivate the decompositions. An explicit
+constant is required here at \(L=4600\), uniformly for the varying
+residue \(N\) and for the actual prime-supported columns.
+
+Even with that input, the general interval \(43<L<4600\) and the
+low-end integers outside the verified classes and direct prefix would
+still require new bounds.
+
+\section{Reproducibility}
+
+The \href{\repo}{repository} contains the source of this manuscript,
+the companion derivations, the rational coefficient tables, and
+the verifiers. The results use three types of computation.
+The endpoint check tests each even integer directly with an exact
+sieve. The analytic verifiers test the finite arithmetic and
+uniformity conditions in a system of analytic inequalities. The
+bridge verifier tests the implications of the proposed upper bound
+in \eqref{eq:high}. The remaining estimate appears explicitly in the
+bridge conclusions.
+
+The computations and manuscript preparation were assisted by OpenAI Codex.
+
+\begin{thebibliography}{9}
+\bibitem{liliu}
+J. Li and J. Liu, \emph{Theorem \((1+1.9)\) on the Goldbach conjecture},
+\href{https://arxiv.org/abs/2606.05224v2}{arXiv:2606.05224v2}, 2026.
+\bibitem{oeshp}
+T. Oliveira e Silva, S. Herzog and S. Pardi,
+\emph{Empirical verification of the even Goldbach conjecture and computation of
+prime gaps up to \(4\cdot10^{18}\)}, Math. Comp. 83 (2014), 2033--2060.
+\href{https://doi.org/10.1090/S0025-5718-2013-02787-1}{DOI}.
+\bibitem{ourproof}
+Our Proof Project, N. Z. Li and Z. Shen,
+\emph{The global \(1+2\) Goldbach conjecture},
+\href{https://doi.org/10.5281/zenodo.24603388}{Zenodo preprint}, 2026.
+\bibitem{leenosal}
+E. S. Lee and P. Nosal,
+\emph{Sharper bounds for the error in the prime number theorem assuming the
+Riemann hypothesis}, \href{https://arxiv.org/abs/2312.05628v4}{arXiv:2312.05628v4}, 2025.
+\bibitem{mv}
+H. L. Montgomery and R. C. Vaughan, \emph{The large sieve},
+Mathematika 20 (1973), 119--134.
+\href{https://doi.org/10.1112/S0025579300004708}{DOI}.
+\bibitem{preissmann}
+E. Preissmann, \emph{Sur une in\'egalit\'e de Montgomery--Vaughan},
+L'Enseignement Math\'ematique 30 (1984), 95--113.
+\href{https://doi.org/10.5169/seals-53823}{DOI}.
+\bibitem{polymath}
+D. H. J. Polymath, \emph{New equidistribution estimates of Zhang type},
+Algebra Number Theory 8 (2014), 2067--2199.
+\href{https://doi.org/10.2140/ant.2014.8.2067}{DOI}.
+\end{thebibliography}
+
+\end{document}

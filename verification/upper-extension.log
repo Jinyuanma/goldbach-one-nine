@@ -1,0 +1,15 @@
+Finite interval [9,875, 9,900]
+Finite Rosser label bins checked: 131,887
+Exact factor patterns checked: 112,488
+Average ordinary modulus mass: 0.03331429
+Parity-split folded modulus mass: 0.001061610 (negative-coefficient charge 0.000011222)
+Folded switched modulus mass: 0.0837209290, leading coefficient: 0.1115516035, auxiliary charge: 4.48e-05
+Short-column leading coefficient: 0.010884292
+Short-column leading coefficient: 0.011327372
+Short-column leading coefficient: 0.010884292
+Ordinary coefficients (unmarked, marked): 0.00101787, 0.00099399
+Switched coefficients (triple, quartet, bad pair): 0.062709 0.066699 0.052892
+Finite-interval switched principal terms: 3.031754072 0.117986595 0.847023323
+Lower main term margin: 0.0026369070
+Upper total error: 0.0025594830
+Residual margin at log N = 9,875: 0.0000774240

@@ -1,0 +1,7 @@
+Medium slice to 16.65, 967007 primes, 4130 residue moduli, 4006/4129 conductors improved
+(4.1, 7] cap 149, support 4130, principal 0.1216327418, residue 0.0066474854, upper 0.1282802272
+(7, 9] cap 109, support 2420, principal 0.0470611226, residue 0.0027208632, upper 0.0497819858
+(9, 11] cap 109, support 2762, principal 0.0272625724, residue 0.0021580281, upper 0.0294206005
+(11, 12.5] cap 149, support 2212, principal 0.0101559833, residue 0.0009007308, upper 0.0110567141
+(12.5, 14.3] cap 197, support 1254, principal 0.0028757430, residue 0.0004065916, upper 0.0032823346
+Full triple upper 0.2218218621, margin at budget 0.148012: -0.0738098621, deletion with bad pairs 0.3909877239

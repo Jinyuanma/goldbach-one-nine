@@ -1,0 +1,137 @@
+Medium monomial exponent bounds: 0.972111150 1.937390460 1.812655305
+Reciprocity phase with linear frequency growth: 447208.210
+Reciprocity phase with spectral frequency growth: 2027391.176
+Local zero-difference bound relative to U^2/Q: 1.5966e-13
+Logarithms of the spectral coefficient-square factors: 31.17637939, 35.13061903
+Logarithms of the distinct-prime coefficient-square factors: 16.35278890, 17.70347293
+Logarithmic bound for the listed spectral factors: -114.49945521
+Local projection costs: character correction < exp(-71), quadrature < exp(-243)
+Local large common-factor off-diagonal bound < exp(-95)
+Finite upper density (base, large-prime exits, small-prime exits, rank tail, total): 5.9101057371 1.2612349443 0.0043786460 0.0001657896 7.1758851170
+Upper bad-pair main term: 0.7561670078. Available progression budget: 0.0403329922
+Restricted level and largest-prime split
+Medium monomial exponent bounds: 0.972111150 1.877270400 1.740857980
+Local equal-short-variable variance bound: 1.1395823e-06
+Reduced gcd split: projection correction < exp(-82), quadrature < exp(-106), large modulus gcd < exp(-61), discarded short pairs < exp(-80)
+Finite upper density (base, large-prime exits, small-prime exits, rank tail, total): 5.9101057371 1.4130265813 0.0043786460 0.0001657896 7.3276767540
+Upper bad-pair main term: 0.7721839232. Available progression budget: 0.0243160768
+Upper error from conductors <= N^0.49: 3.2966187828e-06
+Margin if the high-conductor estimate holds: 0.0168127802
+Coarse rectangular blocks
+Upper bad-pair main term: 0.7761750736. Available progression budget: 0.0203249264
+Upper error from conductors <= N^0.49: 3.2966818485e-07
+Margin if the coarse high-conductor estimate holds: 0.0166245968
+Smooth core and low-level end blocks
+Finite upper density (base, large-prime exits, small-prime exits, rank tail, total): 5.9101057371 2.2586553963 0.0043786460 0.0001657896 8.1733055691
+Extra main term for the low-level complement: 0.0011240775
+Core proved progression error: 3.398553564e-07
+Margin if the smooth core high-conductor estimate holds: 0.0008883628
+Exclude near-equal factors from the high-conductor core
+High-conductor core r <= N^0.494, q/r > N^0.0116
+Extra main term for the low-level complement: 0.0208592301
+Core proved progression error: 3.398553564e-07
+Margin if the smooth core high-conductor estimate holds: 0.0009532102
+Project out medium conductors and large induction cofactors
+High-conductor core r <= N^0.494, q/r > N^0.0116
+Extra main term for the low-level complement: 0.0208592301
+Core proved progression error: 0.0001952408291
+Margin if the smooth core high-conductor estimate holds: 0.0007583092
+Correction for the raw congruence sum: 4.94957256e-05
+Margin if the raw congruence bound holds: 0.0007088135
+Estimate small raw moduli by grouping conductors by their largest sieve prime
+High-conductor core r <= N^0.494, q/r > N^0.0116
+Largest-prime centered variance charges (projection, close pairs, large gcd, Poisson tails): 3.701203317e-40 8.413523537e-07 6.033688659e-10 1.460058411e-20
+The remaining raw moduli satisfy d > N^0.4944 >= r
+Original-scale equal and close short pairs: 4.295308759e-07
+Original-scale pairs with shared modulus factor above N^0.10: 1.921211484e-11
+Original-scale common-period mean: 4.664219219e-14
+Extra main term for the low-level complement: 0.0208592301
+Core proved progression error: 0.0001931174628
+Margin if the smooth core high-conductor estimate holds: 0.0000604326
+Margin if the truncated centered Poisson sum satisfies the budget: 0.0000600202
+High-conductor core r <= N^0.495, q/r > N^0.0096
+Largest-prime centered variance charges (projection, close pairs, large gcd, Poisson tails): 3.701203317e-40 8.824477127e-07 6.312062243e-09 1.531374103e-20
+The remaining raw moduli satisfy d > N^0.495 >= r
+Original-scale equal and close short pairs: 4.505110579e-07
+Original-scale pairs with shared modulus factor above N^0.10: 2.015051924e-11
+Original-scale common-period mean: 4.892040253e-14
+Extra main term for the low-level complement: 0.0174736007
+Core proved progression error: 0.003188301019
+Margin if the smooth core high-conductor estimate holds: 0.0000508784
+Margin if the truncated centered Poisson sum satisfies the budget: 0.0000504402
+Finite upper density (base, large-prime exits, small-prime exits, rank tail, total): 5.9101057371 1.5328609882 0.0043786460 0.0001657896 7.4475111609
+Upper bad-pair main term: 0.7848288565. Available progression budget: 0.0116711435
+High-conductor core r <= N^0.497, q/r > N^0.0056
+Extra main term for the low-level complement: 0.0091846046
+Core proved progression error: 0.0002238501425
+Margin if the smooth core high-conductor estimate holds: 0.0007593921
+Correction for the raw congruence sum: 5.674850531e-05
+Margin if the raw congruence bound holds: 0.0007026436
+Lower modulus ceiling for the smooth core
+Medium monomial exponent bounds: 0.972111150 1.841198364 1.703032442
+Finite upper density (base, large-prime exits, small-prime exits, rank tail, total): 5.9101057371 1.5508694215 0.0043786460 0.0001657896 7.4655195942
+Upper bad-pair main term: 0.7868309709. Available progression budget: 0.0096690291
+Extra main term for the low-level complement: 0.0009393886
+Core proved progression error: 3.398553564e-07
+Margin if the smooth core high-conductor estimate holds: 0.0007260040
+Finite upper density (base, large-prime exits, small-prime exits, rank tail, total): 5.9101057371 1.6172540172 0.0043786460 0.0001657896 7.5319041899
+Upper bad-pair main term: 0.7936803097. Available progression budget: 0.0028196903
+Extra main term for the low-level complement: 0.0008530233
+Core proved progression error: 3.398553564e-07
+Margin if the smooth core high-conductor estimate holds: 0.0007630305
+Upper bad-pair main term: 0.7956116587. Available progression budget: 0.0008883413
+Uniform rectangular sieve at 0.5298, conditional margin 0.0007050446
+Upper bad-pair main term: 0.7963632284. Available progression budget: 0.0001367716
+Uniform rectangular sieve at 0.5293, conditional margin 0.0000134750
+Rosser shells for Polymath Type I/II (lower, upper, delta, Type I, Type II):
+  0.529200 0.529300 0.000128 0.925520 0.997992
+  0.529000 0.529200 0.000328 0.925820 0.997392
+  0.528600 0.529000 0.000728 0.926420 0.996192
+  0.527800 0.528600 0.001528 0.927620 0.993792
+  0.526200 0.527800 0.003128 0.930020 0.988992
+  0.523000 0.526200 0.006328 0.934820 0.979392
+  0.516600 0.523000 0.012728 0.944420 0.960192
+  0.503800 0.516600 0.025528 0.963620 0.921792
+  0.490000 0.503800 0.039328 0.825020 0.679792
+Normalized charge if the uniform Type I/II constant C_6 is at most 140: 0.0001176804848
+Smoothed angle Fourier mass: 59.69993623; low-conductor and truncation charge: 8.682353905e-07
+Smoothed angle charge if the uniform Type I/II constant C_6 is at most 190000: 0.000116257988
+Centered Type II zero frequency: 1,744 exact period checks
+Centered Type II zero-frequency charge: 3.170988792e-06; factor projection: 3.347296752e-20
+Highest-shell Weil leading monomial threshold before frequency allowances: 0.4970992
+Common-modulus divisor switch: 208 exact counting checks
+Centered Type II nonzero-frequency charges (large gcd, equal moduli below it): 1.329991673e-05, 2.844161693e-08
+Centered Type II nonzero-frequency charge for the equal short indices: 2.547667815e-06
+Distinct short indices after the quotient switch: 29,790 exact checks
+Centered quotient projections: 2,480 exact finite averages
+Centered Type II doubly trivial modes: 1.868549838e-07; Poisson tail: 3.204635443e-29; maximal frequency exponent: 0.080728
+Margin if the remaining nonzero-frequency bound holds: 4.114873051e-07
+Mixed Möbius term projections: 9,592 exact finite averages
+Per-shell C_6 bounds including the product of the two centers: 547, 780, 1322, 2659, 6137, 15536, 41630, 115789, 146563
+Combined Type II margin at remaining C_6=190000: 1.368094306e-05
+Combined Type II margin at remaining C_6=210000: 1.923283952e-06
+Type II margin with uniform mixed-divisor cutoff at remaining C_6=190000: 1.236266254e-05
+Type II margin with uniform mixed-divisor cutoff at remaining C_6=210000: 6.918080035e-07
+Type II margin with tighter cutoffs in the top two shells at remaining C_6=210000: 2.513452864e-07
+Refined sieve cap for aggregating the variance terms
+Medium monomial exponent bounds: 0.972867128 1.888670400 1.757245480
+Refined zero-difference factors (completed square, retained congruence): 2.3340205e-15 / sqrt(d), 7.9954921e-30 / d
+Completed zero-difference charge per unit coefficient block: 16.52166 * D^(1/4)
+Refined first-moment charges for unit coefficient bounds (retained zero difference, equal short columns): 9.6699238e-07, 1.0681718e-06
+Progression completion phase: 41,202 exact checks, including 2,562 with a shared modulus factor
+Retained-kernel Ramanujan term relative to its zero-difference bound: log ratio < -1026.018773
+Retained-kernel completion tail relative to its zero-difference bound: log ratio < -562.098064; wider kernels < -393.915521
+Tight first Poisson cutoff: tail log ratio < -1178.981846, log(2FH/S) < -73.931607, repeated-prime log ratio < -70.951863
+Prime-factor mixed moment: 1,274 exact changes of variable
+Joint prime factor: 2,385 phase checks and 17,916 spacing checks
+Joint difference packets: 28,130 exact residue placements, 240 quotient-energy checks
+Distinct prime correlation: 681 phase checks, 1,968 completion checks; sample ratio < 0.018247
+Finite upper density (base, large-prime exits, small-prime exits, rank tail, total): 5.9101057371 1.4776227423 0.0043786460 0.0001657896 7.3922729150
+Upper bad-pair main term: 0.7789595000. Available progression budget: 0.0175405000
+Extra main term for the low-level complement: 0.0010386423
+Core proved progression error: 3.398553564e-07
+Margin if the smooth core high-conductor estimate holds: 0.0007982213
+High-conductor core r <= N^0.4955, q/r > N^0.0086
+Extra main term for the low-level complement: 0.0145814201
+Core proved progression error: 3.398553564e-07
+Margin if the smooth core high-conductor estimate holds: 0.0008554434
